@@ -1,0 +1,19 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/museum.gd" id="1_museum"]
+[ext_resource type="Script" path="res://scripts/walker.gd" id="2_walker"]
+[ext_resource type="Script" path="res://scripts/sound.gd" id="3_sound"]
+
+[ext_resource type="Script" path="res://scripts/night.gd" id="4_night"]
+
+[node name="Night" type="Node3D"]
+script = ExtResource("4_night")
+
+[node name="Museum" type="Node3D" parent="."]
+script = ExtResource("1_museum")
+
+[node name="Deniz" type="CharacterBody3D" parent="."]
+script = ExtResource("2_walker")
+
+[node name="Sound" type="Node" parent="."]
+script = ExtResource("3_sound")
